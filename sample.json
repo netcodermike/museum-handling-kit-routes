@@ -1,0 +1,65 @@
+{
+  "replicas": [
+    {
+      "replica": "Frog cast",
+      "tags": [
+        "comparison",
+        "touchable",
+        "amphibian"
+      ]
+    },
+    {
+      "replica": "Fern card",
+      "tags": [
+        "comparison",
+        "paper"
+      ]
+    },
+    {
+      "replica": "Shell cast",
+      "tags": [
+        "touchable",
+        "shell"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group": "Blue",
+      "station": "Shape table",
+      "slots": [
+        {
+          "slot": "Compare silhouettes",
+          "needs": [
+            "comparison"
+          ]
+        },
+        {
+          "slot": "Trace the shell",
+          "needs": [
+            "shell"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Gold",
+      "station": "Texture table",
+      "slots": [
+        {
+          "slot": "Handle an amphibian replica",
+          "needs": [
+            "touchable",
+            "amphibian"
+          ]
+        },
+        {
+          "slot": "Inspect a slide",
+          "needs": [
+            "magnifier"
+          ]
+        }
+      ]
+    }
+  ]
+}

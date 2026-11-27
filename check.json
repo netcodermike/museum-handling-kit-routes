@@ -1,0 +1,45 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "assigned_slots": 3,
+    "unfilled_slots": 1,
+    "unused_replicas": [],
+    "station_kits": [
+      {
+        "group": "Blue",
+        "station": "Shape table",
+        "slots": [
+          {
+            "slot": "Compare silhouettes",
+            "replica": "Fern card",
+            "candidates": 2
+          },
+          {
+            "slot": "Trace the shell",
+            "replica": "Shell cast",
+            "candidates": 1
+          }
+        ]
+      },
+      {
+        "group": "Gold",
+        "station": "Texture table",
+        "slots": [
+          {
+            "slot": "Handle an amphibian replica",
+            "replica": "Frog cast",
+            "candidates": 1
+          },
+          {
+            "slot": "Inspect a slide",
+            "replica": null,
+            "candidates": 0
+          }
+        ]
+      }
+    ]
+  }
+}
